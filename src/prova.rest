@@ -1,0 +1,8 @@
+
+POST https://api-colores-iota.vercel.app/login
+Content-Type:application/json
+
+{
+    "usuario" : "gemma",
+    "password" : "1234"
+}
